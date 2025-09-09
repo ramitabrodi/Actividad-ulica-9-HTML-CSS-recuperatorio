@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hello World</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="top-bar">
+    <span class="more">MORE</span>
+    <span class="date">Friday, 6 January 2023</span>
+    <div class="search-box">
+      <input type="text" placeholder="SEARCH">
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>HELLO WORLD</h1>
+    <p class="subtitle">NEWSPAPER / MAGAZINE / PUBLISHER</p>
+  </header>
+
+  <!-- Nav -->
+  <nav>
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Layout</a></li>
+      <li><a href="#">News</a></li>
+      <li><a href="#">Economy</a></li>
+      <li><a href="#" class="active">Entertainment</a></li>
+      <li><a href="#">Jobs</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Main content -->
+    <section class="main-content">
+      <article class="featured">
+        <figure>
+          <!-- imagen destacada clickeable -->
+          <a href="imagenes/imagen1.png"><img src="imagenes/imagen1.png" alt="retrato de hombre mayor en blanco y negro"></a>
+        </figure>
+        <h2>Lorem ipsum dui sollicitudin praesent ut mollis primis eros torquent fames</h2>
+        <p class="meta">Steven Job | 21.05.2023</p>
+        <p class="excerpt">La descripción de la noticia destacada va aquí. It is very common and rather normal for blogging beginners to be highly perplexed when it comes to selecting a theme for their blog.</p>
+      </article>
+
+      <h2 class="section-title">~~~ RECENT POSTS ~~~</h2>
+
+      <!-- Post 1 -->
+      <article class="post">
+        <a href="imagenes/imagen2.png"><img src="imagenes/imagen2.png" alt="fachadas de edificios antiguos en la ciudad">
+        <div class="post-text">
+          <h3>Magna aliqua ut enim ad minim veniam</h3>
+          <p class="meta">Steven Job | 13.05.2023</p>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="post">
+        <a href="imagenes/imagen3.png"><img src="imagenes/imagen3.png" alt="retrato de dos mujeres con ropa vintage"></a>
+        <div class="post-text">
+          <h3>LetraSet sheets containing Lorem Ipsum passages</h3>
+          <p class="meta">Steven Job | 16.05.2023</p>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="post">
+        <a href="imagenes/imagen4.png"><img src="imagenes/imagen4.png" alt="vista nocturna de una calle con luces y tráfico"></a>
+        <div class="post-text">
+          <h3>There are many variations of passages of Lorem Ipsum</h3>
+          <p class="meta">Steven Job | 16.05.2023</p>
+        </div>
+      </article>
+
+      <!-- NUEVAS 3 IMÁGENES: Post 4, 5, 6 (agregadas) -->
+      <article class="post">
+        <a href="imagenes/imagen5.png"><img src="imagenes/imagen5.png" alt="paisaje montañoso con nubes bajas"></a>
+        <div class="post-text">
+          <h3>It uses a dictionary of over 200 Latin words</h3>
+          <p class="meta">Steven Job | 15.05.2023</p>
+        </div>
+      </article>
+
+      <article class="post">
+        <a href="imagenes/imagen6.png"><img src="imagenes/imagen6.png" alt="calle con ropa colgada y edificios a los costados"></a>
+        <div class="post-text">
+          <h3>Reading is not only informed by what's going on with us</h3>
+          <p class="meta">Steven Job | 14.05.2023</p>
+        </div>
+      </article>
+
+      <article class="post">
+        <a href="imagenes/imagen7.png"><img src="imagenes/imagen7.png" alt="primer plano de hombre mirando hacia la derecha"></a>
+        <div class="post-text">
+          <h3>What you see and what you're experiencing as you read</h3>
+          <p class="meta">Steven Job | 13.05.2023</p>
+        </div>
+      </article>
+
+      <!-- Paginación -->
+      <div class="pagination">
+        <a href="#prev">&larr; Prev</a>
+        <a href="#" class="active">1</a>
+        <a href="#2">2</a>
+        <a href="#3">3</a>
+        <a href="#next">Next &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="widget popular">
+        <h3>POPULAR ARTICLES</h3>
+        <ol>
+          <li><span class="num">1.</span> Ut enim ad minima veniam</li>
+          <li><span class="num">2.</span> Curse facilisis consectetuer</li>
+          <li><span class="num">3.</span> Excepteur sint occaecat</li>
+          <li><span class="num">4.</span> Quam mauris lorem erat</li>
+          <li><span class="num">5.</span> Nec eget non proin</li>
+        </ol>
+      </div>
+
+      <div class="widget trending">
+        <h3>TRENDING</h3>
+        <figure>
+          <!-- imagen grande trending -->
+          <a href="imagenes/imagen8.png"><img src="imagenes/imagen8.png" alt="concierto con luces y público"></a>
+        </figure>
+        <p class="small-excerpt">Nor again is there anyone who loves or pursues or desires to obtain.</p>
+
+        <ul class="trend-list">
+          <li><a href="imagenes/imagen8.png"><img src="imagenes/imagen8.png" alt="miniatura concierto"></a> <span>Magna aliqua ut enim ad minim veniam</span></li>
+          <li><a href="imagenes/imagen4.png"><img src="imagenes/imagen5.png" alt="miniatura gente en evento"></a> <span>Magna aliqua ut enim ad minim veniam</span></li>
+          <li><a href="imagenes/imagen3.png"><img src="imagenes/imagen3.png" alt="miniatura escenario"></a> <span>Magna aliqua ut enim ad minim veniam</span></li>
+        </ul>
+      </div>
+
+      <div class="widget tags-widget">
+        <h3>TAGS CLOUD</h3>
+        <div class="tags">
+          <span>Business</span>
+          <span>Technology</span>
+          <span>Sport</span>
+          <span>Art</span>
+          <span>Lifestyle</span>
+          <span>Photography</span>
+          <span>Education</span>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+<footer>
+  <div class="footer-widgets">
+    <div class="col">
+      <h4>MOST COMMENTS</h4>
+      <ol>
+        <li><a href="#">Frutious spluttered unlike ouch vivid blinked far inside</a></li>
+        <li><a href="#">Against and lantern where a and gnashed nefarious</a></li>
+        <li><a href="#">Ouch oh alas crud unnecessary invaluable some</a></li>
+        <li><a href="#">And far hey much hello and bashful one save less</a></li>
+      </ol>
+    </div>
+    <div class="col">
+      <h4>LATEST</h4>
+      <ul class="latest-list">
+        <li>
+          <a href="#"><img src="imagenes/imagen5.png" alt="paisaje montañoso"></a>
+          <span>Magna aliqua ut enim ad minim veniam</span>
+        </li>
+        <li>
+          <a href="#"><img src="imagenes/imagen6.png" alt="calle con ropa colgada"></a>
+          <span>Magna aliqua ut enim ad minim veniam quis</span>
+        </li>
+        <li>
+          <a href="#"><img src="imagenes/imagen7.png" alt="primer plano de hombre"></a>
+          <span>Magna aliqua ut enim ad minim veniam quis</span>
+        </li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>CATEGORIES</h4>
+      <ul class="categories-list">
+        <li><a href="#">Business</a></li>
+        <li><a href="#">Entertainment</a></li>
+        <li><a href="#">Environment</a></li>
+        <li><a href="#">Health</a></li>
+        <li><a href="#">Life style</a></li>
+        <li><a href="#">Politics</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">World</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>INSTAGRAM</h4>
+      <div class="insta-grid">
+        <a href="#"><img src="imagenes/imagen8.png" alt="Instagram 1"></a>
+        <a href="#"><img src="imagenes/imagen4.png" alt="Instagram 2"></a>
+        <a href="#"><img src="imagenes/imagen3.png" alt="Instagram 3"></a>
+        <a href="#"><img src="imagenes/imagen7.png" alt="Instagram 4"></a>
+        <a href="#"><img src="imagenes/imagen8.png" alt="Instagram 5"></a>
+        <a href="#"><img src="imagenes/imagen4.png" alt="Instagram 6"></a>
+        <a href="#"><img src="imagenes/imagen3.png" alt="Instagram 7"></a>
+        <a href="#"><img src="imagenes/imagen7.png" alt="Instagram 8"></a>
+        <a href="#"><img src="imagenes/imagen8.png" alt="Instagram 9"></a>
+      </div>
+    </div>
+  </div>
+  <p class="copy">HELLO WORLD — © Copyright 2023. All rights reserved.</p>
+</footer>

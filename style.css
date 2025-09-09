@@ -1,0 +1,279 @@
+/* ====== GENERAL ====== */
+:root{
+  --max-width:1200px;
+  --accent:#111;
+  --muted:#777;
+  --light:#f4f4f4;
+  --primary: #0a66c2;
+}
+*{box-sizing:border-box}
+body{
+  font-family:"Open Sans", Arial, sans-serif;
+  margin:0;
+  color:var(--accent);
+  background:#fff;
+  line-height:1.6;
+}
+a{text-decoration:none;color:var(--accent);}
+
+/* ====== TOP BAR ====== */
+.top-bar{
+  background:var(--light);
+  border-bottom:1px solid #ddd;
+  padding:6px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:14px;
+}
+.top-bar .search-box input{
+  padding:4px 8px;
+  border:1px solid #ccc;
+  font-size:13px;
+}
+
+/* ====== HEADER ====== */
+header{
+  text-align:center;
+  padding:26px 20px 8px;
+  max-width:var(--max-width);
+  margin:0 auto;
+}
+header h1{
+  font-family:"Merriweather", serif;
+  font-weight:800;
+  font-size:48px;
+  margin:0;
+  letter-spacing:2px;
+}
+.subtitle{
+  margin-top:8px;
+  color:var(--muted);
+  font-size:13px;
+  letter-spacing:1px;
+}
+
+/* ====== NAV ====== */
+nav{
+  border-top:1px solid #e6e6e6;
+  border-bottom:1px solid #e6e6e6;
+  background:#fff;
+}
+nav .menu{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:12px 20px;
+  list-style:none;
+  text-align:center;
+  overflow-x:auto;
+}
+nav .menu li{display:inline-block;margin:0 18px}
+nav .menu a{
+  text-decoration:none;color:var(--accent);font-weight:600;
+}
+nav .menu a.active{color:var(--primary)}
+
+/* ====== LAYOUT ====== */
+.container{
+  max-width:var(--max-width);
+  margin:20px auto;
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:30px;
+  padding:0 20px;
+}
+
+/* ====== FEATURED ====== */
+.featured figure{margin:0}
+.featured img{
+  width:100%;
+  max-width: 650px; /* Aumentado a 650px */
+  height:auto;
+  display:block;
+  margin:0 auto 20px auto;
+  border-radius:3px;
+}
+.featured h2{
+  font-family:"Merriweather", serif;
+  font-size:30px;
+  margin:14px 0 6px;
+  line-height:1.05;
+}
+.meta{font-size:12px;color:var(--muted);margin-bottom:10px}
+.excerpt{color:#222;}
+
+/* ====== RECENT POSTS ====== */
+.section-title{
+  text-align:center;margin:40px 0 20px;font-size:20px;font-weight:700;
+  letter-spacing:2px;
+}
+.post{
+  display:flex;gap:18px;margin-bottom:22px;align-items:flex-start;
+}
+.post img{
+  width:180px; /* Aumentado a 180px */
+  height:115px; /* Aumentado para mantener la proporción */
+  object-fit:cover;
+  border-radius:4px
+}
+.post h3{margin:0;font-size:18px;font-weight:700}
+.post .meta{margin-top:6px;color:var(--muted)}
+
+/* ====== PAGINATION ====== */
+.pagination{margin:16px 0}
+.pagination a{
+  display:inline-block;padding:8px 10px;margin-right:8px;border:1px solid #ddd;
+  text-decoration:none;color:var(--accent);font-size:14px;
+}
+.pagination a.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ====== SIDEBAR ====== */
+.sidebar{padding-left:20px}
+.widget{margin-bottom:28px}
+.sidebar h3{
+  font-size:15px;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;
+  border-bottom:2px solid var(--accent);padding-bottom:8px;
+}
+.sidebar ol{padding-left:20px;margin:0}
+.sidebar ol li{margin:10px 0;color:#222}
+.sidebar .trend-list{list-style:none;padding:0;margin-top:10px}
+.sidebar .trend-list li{display:flex;gap:10px;align-items:center;margin:8px 0}
+.sidebar .trend-list img{
+  width:80px; /* Aumentado a 80px */
+  height:80px; /* Aumentado a 80px */
+  object-fit:cover;
+  border-radius:3px
+}
+.small-excerpt{font-size:13px;color:var(--muted);margin:8px 0}
+
+/* tags */
+.tags span{
+  display:inline-block;background:#f2f2f2;padding:6px 9px;margin:6px 6px 0 0;border-radius:3px;font-size:13px;
+}
+
+/* sticky sidebar on large screens */
+@media(min-width:900px){
+  .sidebar{position:sticky;top:90px;align-self:start}
+}
+
+/* ====== FOOTER ====== */
+footer{
+  border-top:1px solid #e6e6e6;
+  margin-top:40px;
+  padding:30px 0 10px;
+  background:#fff;
+}
+.footer-widgets{
+  max-width:var(--max-width);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+  padding:10px 20px;
+}
+.footer-widgets h4{
+  font-family:"Merriweather", serif;
+  font-size:16px;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  margin-bottom:15px;
+  position:relative;
+  font-weight:800;
+}
+.footer-widgets h4::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  background-color: var(--accent);
+  margin-top: 5px;
+}
+.footer-widgets ol,
+.footer-widgets ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+/* Most Comments */
+.col ol li {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 1px dashed #e0e0e0;
+}
+.col ol li a {
+  text-decoration: none;
+  color: inherit;
+}
+.col ol li:last-child {
+  border-bottom: none;
+}
+
+/* Latest */
+.latest-list li {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.latest-list li img {
+  width: 130px; /* Aumentado a 70px */
+  height: 130px; /* Aumentado a 70px */
+  object-fit: cover;
+  border-radius: 4px;
+}
+.latest-list li span {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Categories */
+.categories-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.categories-list li {
+  font-size: 14px;
+}
+.categories-list li a {
+  text-decoration: none;
+  color: #555;
+}
+.categories-list li a::before {
+  content: "› ";
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Instagram */
+.insta-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+.insta-grid img{
+  width:100%;
+  height:100%;
+  aspect-ratio: 1 / 1;
+  object-fit:cover;
+  border-radius:4px;
+}
+.copy{text-align:center;margin-top:14px;color:var(--muted);font-size:13px}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width:899px){
+  header h1{font-size:34px}
+  .container{grid-template-columns:1fr;padding:0 12px}
+  nav .menu li{margin:0 10px}
+  .footer-widgets{grid-template-columns:repeat(2,1fr)}
+  .post img{width:120px;height:80px}
+}
+
+@media(max-width:599px){
+  .footer-widgets {
+    grid-template-columns: 1fr;
+  }
+}
